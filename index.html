@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ar"> ‘«Âœ ﬂ«‘
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>‘«Âœ ﬂ«‘ - ·ÊÕ…  ”ÃÌ· Êœ«‘»Ê—œ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <div class="card login-wrap" id="appCard">
+
+      <!-- LEFT: Login / Register -->
+      <div class="left">
+        <div class="brand">
+          <div class="logo">‘</div>
+          <div>
+            <h1>‘«Âœ ﬂ«‘</h1>
+            <p class="lead">„‰’… ‰ﬁ«ÿ Ê„ﬂ«›¬  -  ”ÃÌ· œŒÊ· ”Â· Ê¬„‰</p>
+          </div>
+        </div>
+
+        <div id="loginScreen">
+          <p class="small">”Ã· «·œŒÊ· · › Õ ·ÊÕ… «· Õﬂ„</p>
+          <form id="loginForm">
+            <input type="email" id="email" placeholder="«·≈Ì„Ì·" required />
+            <input type="password" id="password" placeholder="ﬂ·„… «·„—Ê—" required />
+            <button type="submit" class="primary">œŒÊ·</button>
+            <p class="small">„” Œœ„ ÃœÌœø √œŒ· »Ì«‰« ﬂ √”›· À„ «÷€ÿ ≈‰‘«¡ Õ”«»</p>
+          </form>
+
+          <hr class="sep" />
+
+          <form id="registerForm">
+            <input type="text" id="r_name" placeholder="«·«”„ «·ﬂ«„·" required />
+            <input type="tel" id="r_phone" placeholder="—ﬁ„ «·Â« ›" required />
+            <input type="email" id="r_email" placeholder="«·≈Ì„Ì·" required />
+            <input type="password" id="r_pass" placeholder="ﬂ·„… «·„—Ê—" required />
+            <button type="submit" class="primary">≈‰‘«¡ Õ”«»</button>
+          </form>
+        </div>
+
+        <div id="helpText">
+          <p class="small">«·„·› «·–Ì ”Ì‰‘√ „Õ·Ì« ›Ì «·„ ’›Õ (LocalStorage). Ì„ﬂ‰ﬂ  ⁄œÌ· «·ﬂÊœ ·—»ÿÂ »Œ«œ„ ÕﬁÌﬁÌ.</p>
+        </div>
+      </div>
+
+      <!-- RIGHT: Dashboard (hidden until login) -->
+      <div id="dashboardWrap" style="display:none;min-height:640px">
+        <div class="dashboard">
+          <aside class="sidebar">
+            <div class="user-mini" id="miniProfile">
+              <div class="avatar" id="miniAvatar">’</div>
+              <div>
+                <div id="miniName">«”„ «·„” Œœ„</div>
+                <div class="sub" id="miniEmail">email@ex.com</div>
+              </div>
+            </div>
+
+            <nav class="nav" aria-label="«·’›Õ« ">
+              <button class="active" data-tab="home">«·’›Õ… «·—∆Ì”Ì…</button>
+              <button data-tab="wallet">«·„Õ›Ÿ…</button>
+              <button data-tab="ref">«·≈Õ«·« </button>
+              <button data-tab="profile">„·›Ì</button>
+              <button id="logoutBtn" class="danger"> ”ÃÌ· «·Œ—ÊÃ</button>
+            </nav>
+
+            <footer>
+              <div class="sub">‰”Œ…  Ã—Ì»Ì… ï «Õ ›Ÿ »‰”Œ… «Õ Ì«ÿÌ…</div>
+            </footer>
+          </aside>
+
+          <main class="content">
+            <!-- HOME -->
+            <section id="home" class="tabcontent">
+              <div class="row">
+                <div class="widget">
+                  <div class="sub">«·‰ﬁ«ÿ «·≈Ã„«·Ì…</div>
+                  <div class="points" id="pointsBig">0</div>
+                  <div class="sub">«Ã„⁄ ‰ﬁ«ÿ »„‘«Âœ… «·›ÌœÌÊÂ«  √Ê »œ⁄Ê… √’œﬁ«¡</div>
+                </div>
+                <div class="widget">
+                  <div class="sub">«·„·› «·”—Ì⁄</div>
+                  <div class="profile-quick">
+                    <div class="avatar-large" id="homeAvatar">’</div>
+                    <div>
+                      <div id="homeName">«”„ «·„” Œœ„</div>
+                      <div class="sub" id="homeEmail">email@ex.com</div>
+                    </div>
+                  </div>
+
+                  <hr class="sep" />
+
+                  <div class="sub">—Ê«»ÿ «·›ÌœÌÊÂ«  («÷€ÿ ”Ã· „‘«Âœ… 3 œﬁ«∆ﬁ ·≈÷«›… 50 ‰ﬁÿ…)</div>
+                  <div class="videos" id="videosList"></div>
+                </div>
+              </div>
+
+            </section>
+
+            <!-- WALLET -->
+            <section id="wallet" class="tabcontent" style="display:none">
+              <div class="widget">
+                <div class="sub">—’Ìœﬂ «·Õ«·Ì</div>
+                <div class="points" id="walletPoints">0</div>
+                <div class="target">’‰œÊﬁ ”Õ» ”—Ì⁄ <span>500 ‰ﬁÿ…</span></div>
+
+                <div class="sub">ÿ—ﬁ «·”Õ»</div>
+                <div class="methods">
+                  <label class="method"><input type="radio" name="method" value="etisalat" checked> « ’«·«  ﬂ«‘</label>
+                  <label class="method"><input type="radio" name="method" value="vodafone"> ›Êœ«›Ê‰ ﬂ«‘</label>
+                </div>
+
+                <form id="withdrawForm" class="withdraw-form">
+                  <div class="form-row">
+                    <input type="text" id="withdrawName" placeholder="«·«”„ »«·ﬂ«„·" required />
+                    <input type="tel" id="withdrawNumber" placeholder="—ﬁ„ „Õ›Ÿ… «·«” ·«„" required />
+                  </div>
+                  <div class="form-row">
+                    <input type="number" min="500" id="withdrawPoints" placeholder="⁄œœ «·‰ﬁ«ÿ «·„—«œ ”Õ»Â« (>=500)" required />
+                    <select id="withdrawMethodSelect">
+                      <option value="etisalat">« ’«·«  ﬂ«‘</option>
+                      <option value="vodafone">›Êœ«›Ê‰ ﬂ«‘</option>
+                    </select>
+                  </div>
+                  <div class="form-actions">
+                    <button type="submit" class="primary">ÿ·» ”Õ»</button>
+                    <button type="button" id="cancelWithdraw">≈·€«¡</button>
+                  </div>
+                  <p class="small">”Ì „ ≈—”«· «·ÿ·» ··„—«Ã⁄ ÌœÊÌ« À„ Ì „  ÕÊÌ· «·„»·€ ⁄‰œ «· Õﬁﬁ.</p>
+                </form>
+
+                <div id="withdrawLog" class="log"></div>
+              </div>
+            </section>
+
+            <!-- REFERRALS -->
+            <section id="ref" class="tabcontent" style="display:none">
+              <div class="widget">
+                <div class="sub">—«»ÿ «·≈Õ«·… «·Œ«’ »ﬂ</div>
+                <div class="ref-box">
+                  <div class="ref-link" id="refLink">https://shthed.example/ref/USER123</div>
+                  <button class="copy" id="copyRef">‰”Œ</button>
+                </div>
+
+                <div class="ref-stats">
+                  <div class="stat"><div class="sub">⁄œœ «·≈Õ«·« </div><div class="stat-val" id="refCount">0</div></div>
+                  <div class="stat"><div class="sub">«·‰ﬁ«ÿ „‰ «·≈Õ«·« </div><div class="stat-val" id="refPoints">0</div></div>
+                </div>
+
+                <div class="small">⁄‰œ„« Ì‘ —ﬂ √Õœ ⁄»— —«»ÿﬂ° ÌÕ’· ⁄·Ï 50 ‰ﬁÿ… Ê·√‰  √Ì÷« +50 ‰ﬁÿ….</div>
+              </div>
+            </section>
+
+            <!-- PROFILE -->
+            <section id="profile" class="tabcontent" style="display:none">
+              <div class="widget">
+                <div class="profile-grid">
+                  <div>
+                    <div class="profile-img" id="profileAvatar">’</div>
+                    <div class="upload-wrap">
+                      <input type="file" id="profilePic" accept="image/*" />
+                    </div>
+                  </div>
+                  <div>
+                    <div class="profile-head">
+                      <h3 id="pName">«·«”„</h3>
+                      <div class="sub">‰ﬁ«ÿ: <span id="pPoints">0</span></div>
+                    </div>
+
+                    <div class="sub" id="pEmail">email@ex.com</div>
+                    <div class="sub" id="pPhone">0123456789</div>
+
+                    <hr class="sep" />
+                    <div class="sub">ÿ—ﬁ «·”Õ» «·„”Ã·…</div>
+                    <div id="pMethods" class="methods-list">- « ’«·«  ﬂ«‘<br>- ›Êœ«›Ê‰ ﬂ«‘</div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+          </main>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

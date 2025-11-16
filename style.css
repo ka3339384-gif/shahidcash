@@ -1,0 +1,60 @@
+:root{
+  --bg:#0f1724; --card:#0b1220; --accent:#06b6d4; --muted:#94a3b8; --glass: rgba(255,255,255,0.03);
+  --success: #10b981; --danger:#ef4444;
+  font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,#071028 0%, #07122b 60%);color:#e6eef6}
+a{color:var(--accent)}
+.app{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.card{width:100%;max-width:1100px;border-radius:12px;overflow:hidden;box-shadow:0 10px 40px rgba(2,6,23,0.6)}
+.login-wrap{display:grid;grid-template-columns:420px 1fr}
+.left{padding:36px 28px;background:linear-gradient(90deg, rgba(6,182,212,0.03), transparent);display:flex;flex-direction:column;gap:18px}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+h1{margin:0;font-size:20px}
+.lead{margin:0;color:var(--muted)}
+form{display:flex;flex-direction:column;gap:12px;margin-top:6px}
+input,select{padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:var(--glass);color:inherit}
+button.primary{background:var(--accent);color:#042027;padding:12px;border-radius:10px;border:none;font-weight:700;cursor:pointer}
+.small{font-size:13px;color:var(--muted)}
+.sep{border:none;border-top:1px dashed rgba(255,255,255,0.03);margin:12px 0}
+.dashboard{display:grid;grid-template-columns:260px 1fr;min-height:640px}
+.sidebar{padding:18px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.06));width:260px}
+.user-mini{display:flex;gap:12px;align-items:center;padding:10px;border-radius:10px}
+.avatar{width:54px;height:54px;border-radius:10px;background:linear-gradient(180deg,#fff1, #fff0);display:flex;align-items:center;justify-content:center;font-weight:700}
+.nav{margin-top:18px;display:flex;flex-direction:column;gap:8px}
+.nav button{background:transparent;border:none;color:var(--muted);padding:10px;border-radius:8px;text-align:right;cursor:pointer}
+.nav button.active{background:rgba(255,255,255,0.02);color:var(--accent);font-weight:700}
+.content{padding:26px}
+.row{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.widget{background:var(--card);padding:16px;border-radius:10px}
+.points{font-size:34px;font-weight:800}
+.sub{color:var(--muted);font-size:13px}
+.target{display:flex;align-items:center;justify-content:space-between;padding:12px;border-radius:10px;background:linear-gradient(90deg, rgba(6,182,212,0.03), transparent);margin-top:12px}
+.methods{display:flex;gap:10px;flex-direction:column;margin-top:8px}
+.method{display:flex;gap:10px;align-items:center}
+.ref-box{display:flex;gap:12px;align-items:center}
+.ref-link{background:rgba(255,255,255,0.02);padding:10px;border-radius:8px;word-break:break-all}
+.copy{padding:8px;border-radius:8px;border:none;background:var(--accent);color:#042027;cursor:pointer}
+.profile-grid{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center}
+.profile-img{width:120px;height:120px;border-radius:12px;background:linear-gradient(135deg,#7c3aed,#06b6d4);display:flex;align-items:center;justify-content:center;font-size:28px}
+.videos{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.video-item{display:flex;justify-content:space-between;align-items:center;padding:10px;border-radius:8px;background:rgba(255,255,255,0.02)}
+.form-row{display:flex;gap:8px}
+.form-row > *{flex:1}
+.form-actions{display:flex;gap:8px;margin-top:8px}
+.log{margin-top:12px;font-size:14px;color:var(--muted)}
+.ref-stats{display:flex;gap:12px;margin-top:12px}
+.stat{flex:1;background:rgba(255,255,255,0.02);padding:10px;border-radius:8px}
+.stat-val{font-weight:800;font-size:28px}
+.profile-quick{display:flex;gap:12px;align-items:center;margin-top:8px}
+.avatar-large{width:68px;height:68px;border-radius:10px;background:linear-gradient(135deg,#7c3aed,#06b6d4);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px}
+.upload-wrap{margin-top:8px}
+.profile-head{display:flex;justify-content:space-between;align-items:center}
+.danger{color:var(--danger);background:none;border:none;padding:10px;cursor:pointer}
+@media (max-width:900px){
+  .login-wrap{grid-template-columns:1fr}
+  .dashboard{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+}
